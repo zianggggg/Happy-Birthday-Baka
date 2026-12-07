@@ -1,0 +1,533 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg, #fff4f5, #fffaf0, #f5edff);
+    color: #765363;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    bottom: -30px;
+    animation: floatUp linear infinite;
+    opacity: .65;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+main {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.screen {
+    display: none;
+    min-height: 85vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: fadeIn .5s ease;
+}
+
+.screen.active {
+    display: flex;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    color: #ae6683;
+    margin: 15px 0;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 6vw, 3rem);
+    color: #ae6683;
+    margin: 15px 0;
+}
+
+p {
+    line-height: 1.8;
+    margin: 12px 0;
+}
+
+.small-title {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #c17e9a;
+    font-size: 12px;
+}
+
+.gift {
+    font-size: 100px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.card {
+    background: rgba(255,255,255,.85);
+    border: 1px solid #f2d6e1;
+    border-radius: 25px;
+    padding: 30px;
+    width: 100%;
+    max-width: 580px;
+    box-shadow: 0 15px 40px #b77d9020;
+    margin: 20px 0;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    transition: .2s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(.96);
+}
+
+.primary {
+    background: #d985a2;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 7px 20px #d985a244;
+}
+
+.secondary {
+    background: white;
+    color: #a45e7a;
+    border: 1px solid #efd2dd;
+    padding: 12px 22px;
+    border-radius: 30px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.envelope {
+    font-size: 90px;
+    cursor: pointer;
+    display: inline-block;
+    transition: .3s;
+}
+
+.envelope:hover {
+    transform: rotate(-10deg) scale(1.1);
+}
+
+.letter {
+    text-align: left;
+    background: #fffaf8;
+    border: 1px dashed #e8b5c7;
+    padding: 22px;
+    border-radius: 18px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.cake {
+    font-size: 100px;
+    margin: 15px;
+}
+
+.candles {
+    font-size: 30px;
+    letter-spacing: 8px;
+}
+
+.jar {
+    font-size: 100px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.jar:hover {
+    transform: rotate(-10deg);
+}
+
+.message {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #ad6381;
+    min-height: 75px;
+    margin: 20px 0;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.polaroid {
+    background: white;
+    padding: 10px 10px 15px;
+    box-shadow: 0 5px 20px #9c718522;
+    transform: rotate(-2deg);
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.photo {
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, #fce1e9, #eee7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.polaroid small {
+    display: block;
+    margin-top: 10px;
+}
+
+.progress {
+    height: 5px;
+    background: #f1dce4;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 16.6%;
+    background: #d985a2;
+    transition: .4s;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #b18d9b;
+}
+
+/* POPUP */
+
+#popup {
+    position: fixed;
+    inset: 0;
+    background: #0006;
+    z-index: 20;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.popup-box {
+    background: #fff9fa;
+    border-radius: 25px;
+    padding: 30px;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 40px #0002;
+}
+
+/* CONFETTI */
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    z-index: 30;
+    pointer-events: none;
+    animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(700deg);
+        opacity: 0;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 480px) {
+    .card {
+        padding: 22px 16px;
+    }
+
+    .gift {
+        font-size: 80px;
+    }
+}
+.button-area {
+    position: relative;
+    width: min(100%, 360px);
+    height: 65px;
+    margin-top: 15px;
+}
+
+#runawayBtn {
+    position: absolute;
+    left: 50%;
+    top: 5px;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    transition: left 0.18s ease, top 0.18s ease;
+    z-index: 5;
+}
+
+#runawayBtn:hover {
+    transform: none;
+}
+
+#annoyMessage {
+    color: #c17e9a;
+    font-size: 13px;
+    min-height: 25px;
+}
+
+/* =================================
+   FLAPPY HEAD MINI-GAME
+   ================================= */
+
+.game-intro {
+    max-width: 520px;
+}
+
+.game-card {
+    position: relative;
+    width: min(100%, 420px);
+    margin: 16px auto;
+    padding: 12px;
+    background: rgba(255,255,255,.9);
+    border: 1px solid #f2d6e1;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px #b77d9020;
+    overflow: hidden;
+}
+
+.game-hud {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 8px 10px;
+    color: #a45e7a;
+    font-size: 14px;
+}
+
+#flappyCanvas {
+    display: block;
+    width: 100%;
+    height: 440px;
+    border-radius: 16px;
+    touch-action: none;
+    background: #fff0f5;
+}
+
+.game-overlay {
+    position: absolute;
+    inset: 48px 12px 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    border-radius: 16px;
+    background: rgba(255, 248, 251, .88);
+    backdrop-filter: blur(4px);
+    transition: opacity .2s ease;
+    z-index: 2;
+}
+
+.game-overlay-content {
+    max-width: 290px;
+}
+
+.game-overlay h3 {
+    color: #ae6683;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.game-overlay p {
+    font-size: 14px;
+}
+
+.game-face {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto;
+    animation: bounce 1.5s infinite;
+}
+
+.game-face img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.game-hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.tap-hint {
+    color: #b47791;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: .5px;
+    margin: 10px 2px 2px;
+}
+
+@media (max-width: 480px) {
+    .game-card {
+        padding: 9px;
+    }
+
+    #flappyCanvas {
+        height: 420px;
+    }
+
+    .game-overlay {
+        inset: 45px 9px 42px;
+    }
+}
+/* EXTRA MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    main {
+        padding: 20px 14px;
+    }
+
+    .screen {
+        min-height: 80vh;
+    }
+
+    h1 {
+        font-size: clamp(2rem, 9vw, 3rem);
+    }
+
+    h2 {
+        font-size: clamp(1.7rem, 7vw, 2.3rem);
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 20px 15px;
+        border-radius: 20px;
+    }
+
+    .gift,
+    .cake,
+    .jar {
+        font-size: 75px;
+    }
+
+    .message {
+        font-size: 19px;
+    }
+
+    .photo-grid {
+        gap: 10px;
+    }
+
+    .polaroid {
+        padding: 7px 7px 12px;
+    }
+
+    .navigation {
+        gap: 8px;
+    }
+
+    .primary,
+    .secondary {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .game-card {
+        width: 100%;
+    }
+
+    #flappyCanvas {
+        height: 400px;
+    }
+}
+.letter {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+.photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.polaroid {
+    min-width: 0;
+}

@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, You Weirdo! 💗</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div id="popup">
+    <div class="popup-box">
+        <h2 id="popupTitle">HEY YOU!</h2>
+        <p id="popupText">Why are you clicking everything?</p>
+        <button class="primary" id="closePopup">Okay, sorry</button>
+    </div>
+</div>
+
+<main>
+
+<div class="progress">
+    <div id="progressBar"></div>
+</div>
+
+<!-- PAGE 1: WELCOME -->
+<section class="screen active" id="page1">
+
+    <div class="small-title">Attention: Birthday Person Detected</div>
+
+    <div class="gift">🎁</div>
+
+    <h1>OH. IT'S YOUR BIRTHDAY.</h1>
+
+    <p>
+        Unfortunately for you, I made an entire website.
+        You are legally required to enjoy it.
+    </p>
+
+<button class="primary" id="startBtn">
+    YES, OPEN IT!
+</button>
+
+<div class="button-area">
+    <button class="secondary" id="runawayBtn">
+        NO, I DON'T WANT IT 🙄
+    </button>
+</div>
+
+<p id="annoyMessage">Oh? You think you have a choice?</p>
+
+    <footer>
+        made with love, chaos, and questionable coding decisions
+    </footer>
+
+</section>
+
+
+<!-- PAGE 2: LETTER -->
+<section class="screen" id="page2">
+
+    <div class="small-title">Step 1 · A little surprise</div>
+
+    <h2>I made you something...</h2>
+
+    <div class="card">
+
+        <div class="envelope" id="envelope">💌</div>
+
+        <p>Tap the envelope. Go on. It won't bite. Probably.</p>
+
+        <div class="letter hidden" id="letter">
+
+            Dear birthday gremlin,
+
+            <br><br>
+
+            HAPPY BIRTHDAY, BAKA!
+
+            Congratulations on surviving another year
+            without getting yourself banned from society.
+            I'm honestly impressed.
+
+            <br><br>
+
+            But seriously, I'm really happy to meet you this year.
+            Thank you for the laughs, the nonsense,
+            and all the little memories.
+
+            <br><br>
+
+            I hope this year brings you beautiful girls with big
+            boobies and pink miming.
+            <br><br>
+
+            Please get married, I can feel the loneliness in your soul from here.
+            Mwehehehehehe :P
+
+            <br><br>
+
+            Your favourite headache,
+
+            <br>
+            <strong>Grace ♡</strong>
+
+        </div>
+    </div>
+
+    <div class="navigation">
+        <button class="secondary" data-go="1">← Back</button>
+        <button class="primary" data-go="3">Next surprise →</button>
+    </div>
+
+</section>
+
+
+<!-- PAGE 3: BIRTHDAY CAKE -->
+<section class="screen" id="page3">
+
+    <div class="small-title">Step 2 · Make a wish</div>
+
+    <h2>A cake. Don't eat the screen.</h2>
+
+    <div class="card">
+
+        <div class="candles" id="candles">🕯️ 🕯️ 🕯️</div>
+
+        <div class="cake">🎂</div>
+
+        <p id="cakeMessage">
+            Close your eyes and make a wish!
+            No wishing for unlimited money. That's cheating.
+        </p>
+
+        <button class="primary" id="blowBtn">
+            BLOW THE CANDLES! 💨
+        </button>
+
+    </div>
+
+    <div class="navigation">
+        <button class="secondary" data-go="2">← Back</button>
+        <button class="primary" data-go="5">Next surprise →</button>
+    </div>
+
+</section>
+
+
+<!-- PAGE 5: MESSAGE JAR -->
+<section class="screen" id="page5">
+
+    <div class="small-title">Step 4 · Compliments (unfortunately)</div>
+
+    <h2>A jar of random messages</h2>
+
+    <div class="card">
+
+        <div class="jar" id="jar">🫙</div>
+
+        <p>Tap the jar. I worked hard on these. 🙄</p>
+
+        <div class="message" id="randomMessage">
+            You're my favourite headache. ♡
+        </div>
+
+        <button class="secondary" id="messageBtn">
+            Give me another!
+        </button>
+
+    </div>
+
+    <div class="navigation">
+        <button class="secondary" data-go="3">← Back</button>
+        <button class="primary" data-go="6">One last thing →</button>
+    </div>
+
+</section>
+
+
+<!-- PAGE 6: FINAL MESSAGE -->
+<section class="screen" id="page6">
+
+    <div style="font-size:50px">🌙 ✨ 💗</div>
+
+    <div class="small-title">The final message</div>
+
+    <h1>HAPPY BIRTHDAY, YOU WEIRDO!</h1>
+
+    <div class="card">
+
+        <p>
+            May Allah make your coming years better than your past, 
+            your prayers answered, 
+            and your heart content with His plans.
+        </p>
+
+        <h2 style="font-size:30px">
+            We are glad you exist.
+        </h2>
+
+        <p>Love you, loser. Don't make it weird. ♡</p>
+
+    </div>
+
+    <button class="primary" id="loveBtn">
+        Press for dramatic affection 💗
+    </button>
+
+    <button class="primary" data-go="7" style="margin-top:12px">
+        WAIT! ONE MORE THING: PLAY A GAME 🎮
+    </button>
+
+    <button class="secondary" id="restartBtn" style="margin-top:12px">
+        ↻ Make me do it again
+    </button>
+
+    <footer>okay bye. go eat cake. ✧</footer>
+
+</section>
+
+<!-- PAGE 7: FLAPPY HEAD MINI-GAME -->
+<section class="screen" id="page7">
+    <div class="small-title">Bonus level · Birthday chaos</div>
+    <h2>FLAPPY HEAD 💀</h2>
+    <p class="game-intro">Tap the screen to keep his head in the air. Dodge the cakes. Try not to embarrass yourself.</p>
+
+    <div class="game-card">
+        <div class="game-hud">
+            <span>Score: <strong id="gameScore">0</strong></span>
+            <span>Best: <strong id="gameBest">0</strong></span>
+        </div>
+        <canvas id="flappyCanvas" aria-label="Flappy Head game. Tap to fly and avoid the birthday cake obstacles."></canvas>
+        <div class="game-overlay" id="gameOverlay">
+            <div class="game-overlay-content">
+                <div class="game-face"><img src="his-head.png" alt="His head"></div>
+                <h3 id="gameTitle">READY, BIRTHDAY BOY?</h3>
+                <p id="gameDescription">Tap the button, then tap anywhere on the game to flap. Avoid the cakes!</p>
+                <button class="primary" id="gameStartBtn">START GAME 🎂</button>
+            </div>
+        </div>
+        <p class="tap-hint">📱 PHONE CONTROLS: TAP ANYWHERE IN THE GAME TO FLAP</p>
+    </div>
+
+    <div class="navigation">
+        <button class="secondary" data-go="6">← Back to birthday wishes</button>
+        <button class="primary" id="gameReplayBtn">Play again ↻</button>
+    </div>
+</section>
+
+</main>
+
+<!-- Connect JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
